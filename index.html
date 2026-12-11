@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="connect-src 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf7f2">
+  <title>Warm Day Ledger｜暖日記帳</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <script defer src="ledger.js"></script>
+  <script defer src="cloud-model.js"></script>
+  <script defer src="cloud.js"></script>
+  <script defer src="layout.js"></script>
+  <script defer src="market.js"></script>
+  <script defer src="projects.js"></script>
+  <script defer src="funding.js"></script>
+  <script defer src="pool.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要內容</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="#home"><span class="mark" aria-hidden="true">✿</span><span>Warm Day Ledger<small>暖日記帳</small></span></a>
+      <time id="today"></time>
+    </div>
+  </header>
+  <div class="shell">
+    <aside class="sidebar">
+      <nav aria-label="主要導覽" id="navigation">
+        <a href="#home"><span aria-hidden="true">⌂</span>首頁總覽</a>
+        <a href="#daily"><span aria-hidden="true">▤</span>日常記帳</a>
+        <a href="#accounts"><span aria-hidden="true">▱</span>銀行帳戶</a>
+        <a href="#invest"><span aria-hidden="true">⌁</span>股票投資</a>
+        <a href="#family"><span aria-hidden="true">◫</span>家庭報表</a>
+        <a href="#projects"><span aria-hidden="true">▣</span>專案管理</a>
+        <a href="#settings"><span aria-hidden="true">⚙</span>設定</a>
+      </nav>
+      <p class="local"><span aria-hidden="true">●</span> 公開展示版・資料僅保存在此瀏覽器</p>
+    </aside>
+    <main id="main" tabindex="-1">
+      <div id="cloud-bar" class="cloud-bar" hidden></div>
+      <div class="perspective" id="perspective">
+        <span id="scope-label">記帳視角</span>
+        <div class="segmented" id="scopes" role="group" aria-labelledby="scope-label"></div>
+      </div>
+      <div id="view"></div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="dialog-head"><h2 id="dialog-title"></h2><button type="button" class="ghost close" aria-label="關閉">×</button></div>
+    <div id="dialog-body"></div>
+  </dialog>
+</body>
+</html>
